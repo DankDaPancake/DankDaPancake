@@ -17,14 +17,3 @@ I’m a developer who treats software like a perfect milk coffee: it needs a str
 [![](https://visitcount.itsvg.in/api?id=DankDaPancake&icon=1&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
----
-
-## 🛠️ The Roastery (Featured Projects)
-- *Empty cup*
-
-## 🍯 What’s Currently Brewing?
-- *Empty cup*
----
-
-> *"Turning complex logic into smooth experiences, one brew at a time."*
